@@ -1,6 +1,6 @@
 # Aplikasi Booking Service Kendaraan
 
-> Technical & UI/UX Assessment — Mobile Application Development (Flutter) & Product Interface Design **ServisinAja**
+> Technical & UI/UX Assessment — Mobile Application Development (Flutter) & Product Interface Design
 
 A Flutter mobile application for booking motorcycle service appointments, featuring vehicle management (garage), service selection, schedule booking, live tracking, and booking history.
 
